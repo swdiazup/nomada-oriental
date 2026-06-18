@@ -1,0 +1,1532 @@
+
+/* home */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #E6DDD0;
+    color: #2A211C;
+    font-family: "Petrona", serif;
+}
+
+
+header,
+.encabezado {
+    background-color: #F5F1EA;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo img {
+    width: 160px;
+    height: auto;
+}
+
+.logo h1 {
+    font-family: "Tinos", serif;
+    font-style: italic;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+
+.marca {
+    font-family: "Tinos", serif;
+    font-size: 1.8rem;
+    font-style: italic;
+    color: #1d120f;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+.logo-img {
+    width: 160px;
+    max-width: 160px;
+    height: auto;
+    display: block;
+}
+
+
+.navegacion ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navegacion a {
+    text-decoration: none;
+    color: #2A211C;
+    font-size: 16px;
+}
+
+.navegacion a:hover {
+    color: #7b1d24;
+}
+
+
+
+.hero {
+    background-color: #6E1218;
+    color: #F5F1EA;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero p {
+    color: #C8A96B;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-family: "Tinos", serif;
+    font-style: italic;
+    font-size: 56px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+
+form {
+    background-color: #F5F1EA;
+    width: 60%;
+    margin: 30px auto 0;
+    padding: 12px;
+    border-radius: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    border: none;
+    padding: 12px;
+    font-family: "Petrona", serif;
+}
+
+input[type="search"],
+input[type="text"] {
+    flex: 1;
+    background-color: transparent;
+}
+
+input[type="submit"] {
+    background-color: #C8A96B;
+    color: #2A211C;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+
+.destinos {
+    padding: 50px 40px;
+}
+
+.destinos h2,
+.temporada h2 {
+    font-size: 38px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.botones {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.botones a {
+    background-color: #F5F1EA;
+    padding: 10px 16px;
+    text-decoration: none;
+    color: #2A211C;
+    border-radius: 6px;
+}
+
+
+iframe {
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+}
+
+
+.temporada {
+    padding: 0 40px 60px;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.tarjetas article {
+    background-color: #F5F1EA;
+    width: 32%;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tarjetas article img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.tarjetas article h3 {
+    font-size: 22px;
+    font-weight: 600;
+    padding: 15px 15px 5px;
+}
+
+.tarjetas article p {
+    font-size: 16px;
+    color: #7A6A5F;
+    padding: 0 15px 20px;
+}
+
+/*PÁGINA DESTINOS */
+
+.hero-destinos {
+    background-color: #76181d;
+    color: #f6ead7;
+    padding: 1.2rem 2.2rem 2rem;
+}
+
+.miga {
+    color: #d6a96f;
+    font-weight: 700;
+    margin-bottom: 0.7rem;
+}
+
+.hero-destinos h1 {
+    font-family: "Tinos", serif;
+    font-size: 2.5rem;
+    font-style: italic;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+.hero-destinos p:last-child {
+    color: #d6a96f;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+
+.contenedor-destinos {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    min-height: 80vh;
+}
+
+
+.filtros {
+    padding: 2rem 1.5rem;
+    border-right: 1px solid #8f826f;
+    background-color: #efe5d6;
+}
+
+.filtros h2 {
+    font-size: 1.25rem;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+}
+
+.menu-regiones {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.menu-regiones a {
+    text-decoration: none;
+    color: #1d120f;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.35rem;
+}
+
+.menu-regiones strong {
+    color: #d5a35e;
+    font-weight: 400;
+}
+
+.caja-clima {
+    background-color: #e0cd9f;
+    margin-top: 4rem;
+    padding: 1rem;
+    max-width: 250px;
+}
+
+.caja-clima h3 {
+    font-size: 1.3rem;
+    line-height: 1.1;
+    font-weight: 400;
+}
+
+.caja-clima p {
+    font-size: 1.15rem;
+    line-height: 1.1;
+    margin-bottom: 0.7rem;
+}
+
+.caja-clima a {
+    color: #7b1d24;
+    text-decoration: none;
+    font-size: 0.8rem;
+}
+
+
+.listado {
+    padding: 2rem 1.5rem 4rem;
+}
+
+.listado > h2 {
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+}
+
+
+.region {
+    margin-bottom: 2rem;
+}
+
+.region summary {
+    background-color: #e0cd9f;
+    padding: 1rem 1.2rem;
+    cursor: pointer;
+    list-style: none;
+    font-size: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.region summary::-webkit-details-marker {
+    display: none;
+}
+
+.region summary::after {
+    content: "";
+    width: 0;
+    height: 0;
+    border-left: 9px solid transparent;
+    border-right: 9px solid transparent;
+    border-top: 11px solid #111;
+    transition: transform 0.3s ease;
+}
+
+.region[open] summary::after {
+    transform: rotate(180deg);
+}
+
+
+.grilla-destinos {
+    background-color: #f2e6d4;
+    padding: 1.8rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.2rem 3rem;
+    align-items: start;
+}
+
+.card-destino {
+    background-color: #f8f5ef;
+    border-radius: 0 0 16px 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card-destino img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-destino .info-destino {
+    padding: 18px 22px 24px;
+}
+.card-destino {
+    position: relative;
+    background-color: transparent;
+    min-height: 160px;
+}
+
+.card-destino img {
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    display: block;
+    background-color: #ddd;
+}
+
+.card-destino div {
+    background-color: #f2e6d4;
+    padding-top: 0.3rem;
+}
+
+.card-destino small {
+    display: block;
+    font-size: 0.68rem;
+    color: #5f5144;
+}
+
+.card-destino h3 {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #2b1a14;
+}
+
+.card-destino.destacado::before {
+    content: "Destacado";
+    position: absolute;
+    top: 0.45rem;
+    left: 0.45rem;
+    background-color: #d6a96f;
+    color: #4a231a;
+    font-size: 0.65rem;
+    padding: 0.2rem 0.5rem;
+}
+.card-destino.destacado::before {
+    content: "Destacado";
+    position: absolute;
+    top: 0.45rem;
+    left: 0.45rem;
+    background-color: #d6a96f;
+    color: #4a231a;
+    font-size: 0.65rem;
+    padding: 0.2rem 0.5rem;
+}
+
+.boton-volver-contenedor {
+    padding: 2rem 2.2rem 3rem;
+    background-color: #E6DDD0;
+}
+
+.boton-volver {
+    display: inline-block;
+    background-color: #e0cd9f;
+    color: #2A211C;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    box-shadow: 0 6px 14px rgba(42, 33, 28, 0.08);
+}
+
+.boton-volver:hover {
+    background-color: #d6a96f;
+}
+
+
+footer,
+.pie {
+    background-color: #6E1218;
+    color: #F5F1EA;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 900px) {
+    header,
+    .encabezado {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .navegacion ul {
+        flex-wrap: wrap;
+        gap: 0.8rem;
+    }
+
+    form {
+        width: 90%;
+        flex-direction: column;
+    }
+
+    .tarjetas {
+        flex-direction: column;
+    }
+
+    .tarjetas article {
+        width: 100%;
+    }
+
+    .contenedor-destinos {
+        grid-template-columns: 1fr;
+    }
+
+    .filtros {
+        border-right: none;
+        border-bottom: 1px solid #8f826f;
+    }
+
+    .caja-clima {
+        max-width: 100%;
+        margin-top: 2rem;
+    }
+
+    .grilla-destinos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    header,
+    .encabezado {
+        padding: 1rem;
+    }
+
+    .logo h1,
+    .marca {
+        font-size: 1.45rem;
+    }
+
+    .logo-img {
+        width: 30px;
+        max-width: 30px;
+    }
+
+    .navegacion ul {
+        flex-direction: column;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    .hero-destinos {
+        padding: 1rem;
+    }
+
+    .hero-destinos h1 {
+        font-size: 2rem;
+    }
+
+    .destinos,
+    .temporada,
+    .filtros,
+    .listado {
+        padding: 1.2rem;
+    }
+
+    .menu-regiones a {
+        font-size: 1.1rem;
+    }
+
+    .grilla-destinos {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1rem;
+    }
+}
+
+
+/*PÁGINA GUÍAS*/
+
+.hero-guias {
+    background-color: #76181d;
+    color: #f6ead7;
+    padding: 1.2rem 2.2rem 2rem;
+}
+
+.hero-guias h1 {
+    font-family: "Tinos", serif;
+    font-size: 2.5rem;
+    font-style: italic;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+.hero-guias p:last-child {
+    color: #d6a96f;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.guias-contenido {
+    padding: 2rem 2.2rem 3rem;
+}
+
+.guias-contenido > h2 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+}
+
+.grilla-guias {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.8rem;
+    margin-bottom: 2.5rem;
+    align-items: start;
+}
+
+.guia-card {
+    background-color: #e0cd9f;
+    padding: 1.2rem;
+    min-height: 210px;
+    border-radius: 10px;
+}
+
+.guia-card summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.guia-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.icono-guia {
+    font-size: 2.3rem;
+    color: #76181d;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.guia-card h3 {
+    color: #76181d;
+    font-size: 1.1rem;
+    margin-bottom: 0.6rem;
+}
+
+.guia-card p {
+    font-size: 0.9rem;
+    line-height: 1.25;
+    margin-bottom: 1rem;
+}
+
+.leer-guia {
+    background-color: #d6bd7c;
+    color: #2A211C;
+    padding: 0.4rem 0.7rem;
+    border-radius: 15px;
+    display: inline-block;
+    font-size: 0.9rem;
+}
+
+.guia-desplegable {
+    border-top: 1px solid #b89b5c;
+    margin-top: 1rem;
+    padding-top: 1rem;
+}
+
+.guia-desplegable p {
+    font-size: 0.9rem;
+    line-height: 1.35;
+    margin-bottom: 0.8rem;
+}
+
+.guia-card[open] .leer-guia {
+    background-color: #76181d;
+    color: #f6ead7;
+}
+
+.guia-card[open] .leer-guia {
+    font-size: 0;
+}
+
+.guia-card[open] .leer-guia::after {
+    content: "Cerrar guía ↑";
+    font-size: 0.9rem;
+}
+
+.presupuesto-guia {
+    border-top: 1px solid #b8aa94;
+    padding: 1.5rem 0;
+}
+
+.presupuesto-guia h2 {
+    font-family: "Tinos", serif;
+    font-style: italic;
+    color: #76181d;
+    font-size: 1.6rem;
+    margin-bottom: 0.6rem;
+}
+
+.presupuesto-guia p {
+    line-height: 1.45;
+}
+
+.volver {
+    display: inline-block;
+    margin-top: 1rem;
+    background-color: #e0cd9f;
+    color: #2A211C;
+    text-decoration: none;
+    padding: 0.5rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.85rem;
+}
+
+
+@media (max-width: 900px) {
+    .grilla-guias {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .hero-guias {
+        padding: 1rem;
+    }
+
+    .hero-guias h1 {
+        font-size: 2rem;
+    }
+
+    .guias-contenido {
+        padding: 1.2rem;
+    }
+
+    .grilla-guias {
+        grid-template-columns: 1fr;
+    }
+}
+
+/*mobile*/
+@media (max-width: 768px) {
+    .contenedor-destinos {
+        display: block;
+    }
+
+    .menu-regiones {
+        display: flex;
+        flex-direction: row;
+        gap: 0.6rem;
+        overflow-x: auto;
+    }
+
+    .caja-clima {
+        display: none;
+    }
+
+    .listado {
+        padding: 1.2rem;
+    }
+    
+    .grilla-destinos {
+        grid-template-columns: repeat(2,1fr);
+        gap: 1.2rem;
+        padding: 1rem;
+     }
+
+     .grilla-guias {
+        grid-template-columns: repeat(3,1fr);
+        gap: 1rem;
+     }
+
+}
+
+/*PÁGINA CLIMAS Y ÉPOCAS*/
+
+.hero-climas {
+    background-color: #76181d;
+    color: #f6ead7;
+    padding: 1.2rem 2.2rem 2rem;
+}
+
+.hero-climas h1 {
+    font-family: "Tinos", serif;
+    font-size: 2.5rem;
+    font-style: italic;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+.hero-climas p:last-child {
+    color: #d6a96f;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.climas-contenido {
+    background-color: #E6DDD0;
+    padding: 1.5rem 1.5rem 0;
+}
+
+.botones-estaciones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.botones-estaciones a {
+    background-color: #f8f5ef;
+    color: #2A211C;
+    text-decoration: none;
+    text-align: center;
+    padding: 0.8rem 1rem;
+    border-radius: 10px;
+    font-family: "Tinos", serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    box-shadow: 0 6px 14px rgba(42, 33, 28, 0.06);
+}
+
+.botones-estaciones a.activo {
+    background-color: #76181d;
+    color: #f6ead7;
+}
+
+.grilla-climas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.8rem;
+}
+
+.card-clima {
+    background-color: #f8f5ef;
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(42, 33, 28, 0.08);
+}
+
+.card-clima img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-clima div {
+    padding: 1rem;
+}
+
+.card-clima h3 {
+    font-family: "Tinos", serif;
+    color: #76181d;
+    font-size: 1.45rem;
+    margin-bottom: 0.2rem;
+}
+
+.card-clima p {
+    font-size: 0.95rem;
+    line-height: 1.25;
+}
+
+.card-clima small {
+    display: block;
+    color: #5f5144;
+    margin: 0.25rem 0;
+}
+
+.tip-viajero {
+    background-color: #f8f5ef;
+    margin: 4rem -1.5rem 0;
+    padding: 1.5rem;
+}
+
+.tip-viajero h2 {
+    color: #76181d;
+    font-size: 1.3rem;
+    margin-bottom: 0.3rem;
+}
+
+.tip-viajero > p {
+    color: #7A6A5F;
+    margin-bottom: 1.3rem;
+}
+
+.grilla-tips {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+}
+
+.grilla-tips article {
+    background-color: #e0cd9f;
+    padding: 1rem;
+    border-radius: 10px;
+    min-height: 90px;
+}
+
+.grilla-tips span {
+    display: inline-block;
+    border: 1px solid #7A6A5F;
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+}
+
+.grilla-tips p {
+    font-size: 0.85rem;
+    line-height: 1.2;
+}
+
+/* Responsive climas */
+
+@media (max-width: 900px) {
+    .grilla-climas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grilla-tips {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .botones-estaciones {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .hero-climas {
+        padding: 1rem;
+    }
+
+    .hero-climas h1 {
+        font-size: 2rem;
+    }
+
+    .climas-contenido {
+        padding: 1rem 1rem 0;
+    }
+
+    .grilla-climas {
+        grid-template-columns: 1fr;
+    }
+
+    .grilla-tips {
+        grid-template-columns: 1fr;
+    }
+
+    .botones-estaciones {
+        grid-template-columns: 1fr;
+    }
+
+    .tip-viajero {
+        margin: 3rem -1rem 0;
+        padding: 1rem;
+    }
+}
+.tabs-estaciones input {
+    display: none;
+}
+
+.botones-estaciones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.botones-estaciones label {
+    background-color: #f8f5ef;
+    color: #2A211C;
+    text-align: center;
+    padding: 0.8rem 1rem;
+    border-radius: 10px;
+    font-family: "Tinos", serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 6px 14px rgba(42, 33, 28, 0.06);
+}
+
+#verano:checked ~ .botones-estaciones label[for="verano"],
+#primavera:checked ~ .botones-estaciones label[for="primavera"],
+#otono:checked ~ .botones-estaciones label[for="otono"],
+#invierno:checked ~ .botones-estaciones label[for="invierno"] {
+    background-color: #76181d;
+    color: #f6ead7;
+}
+
+.contenido-estacion {
+    display: none;
+}
+
+#verano:checked ~ .contenido-verano,
+#primavera:checked ~ .contenido-primavera,
+#otono:checked ~ .contenido-otono,
+#invierno:checked ~ .contenido-invierno {
+    display: block;
+}
+/*PÁGINA ITINERARIOS*/
+
+.hero-itinerarios {
+    background-color: #76181d;
+    color: #f6ead7;
+    padding: 1.2rem 2.2rem 2rem;
+}
+
+.hero-itinerarios h1 {
+    font-family: "Tinos", serif;
+    font-size: 2.5rem;
+    font-style: italic;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+.hero-itinerarios p:last-child {
+    color: #d6a96f;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.itinerarios-contenido {
+    background-color: #E6DDD0;
+    padding: 1.4rem 1.4rem 1.5rem;
+    min-height: 78vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.tabs-itinerarios input {
+    display: none;
+}
+
+.filtros-itinerarios {
+    display: grid;
+    grid-template-columns: 0.8fr 1.5fr 1.5fr 1.6fr;
+    gap: 1.4rem;
+    margin-bottom: 2rem;
+}
+
+.filtros-itinerarios label {
+    background-color: #f8f5ef;
+    color: #2A211C;
+    text-align: center;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    font-family: "Tinos", serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    cursor: pointer;
+    box-shadow: 0 6px 14px rgba(42, 33, 28, 0.06);
+}
+
+#todos-itinerarios:checked ~ .filtros-itinerarios label[for="todos-itinerarios"],
+#corta-itinerarios:checked ~ .filtros-itinerarios label[for="corta-itinerarios"],
+#media-itinerarios:checked ~ .filtros-itinerarios label[for="media-itinerarios"],
+#larga-itinerarios:checked ~ .filtros-itinerarios label[for="larga-itinerarios"] {
+    background-color: #76181d;
+    color: #f6ead7;
+}
+
+.grilla-itinerarios {
+    width: 86%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.card-ruta {
+    display: none;
+    background-color: #f8f5ef;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 8px 18px rgba(42, 33, 28, 0.08);
+}
+
+#todos-itinerarios:checked ~ .grilla-itinerarios .card-ruta {
+    display: block;
+}
+
+#corta-itinerarios:checked ~ .grilla-itinerarios .ruta-corta {
+    display: block;
+}
+
+#media-itinerarios:checked ~ .grilla-itinerarios .ruta-media {
+    display: block;
+}
+
+#larga-itinerarios:checked ~ .grilla-itinerarios .ruta-larga {
+    display: block;
+}
+
+.card-ruta summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.card-ruta summary::-webkit-details-marker {
+    display: none;
+}
+
+.cabecera-ruta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.duracion {
+    background-color: #e0cd9f;
+    color: #76181d;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.etiquetas-ruta {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.etiquetas-ruta span {
+    font-size: 0.65rem;
+    color: #5f5144;
+}
+
+.card-ruta h2 {
+    font-family: "Tinos", serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.55rem;
+    color: #2A211C;
+    margin-bottom: 0.2rem;
+}
+
+.ruta-ciudades {
+    font-size: 0.75rem;
+    color: #2A211C;
+    margin-bottom: 1.5rem;
+}
+
+.linea-ruta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    position: relative;
+    text-align: center;
+    margin-bottom: 1.3rem;
+}
+
+.linea-ruta.cuatro-paradas {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.linea-ruta::before {
+    content: "";
+    position: absolute;
+    top: 13px;
+    left: 12%;
+    right: 12%;
+    height: 2px;
+    background-color: #d6a96f;
+}
+
+.linea-ruta div {
+    position: relative;
+    z-index: 1;
+}
+
+.linea-ruta span {
+    display: block;
+    width: 20px;
+    height: 20px;
+    background-color: #76181d;
+    border: 4px solid #f8f5ef;
+    border-radius: 50%;
+    margin: 0 auto 0.4rem;
+}
+
+.linea-ruta div:last-child span {
+    background-color: #d6a96f;
+}
+
+.linea-ruta p {
+    font-size: 0.75rem;
+    color: #2A211C;
+    margin: 0;
+}
+
+.linea-ruta small {
+    color: #c49b5b;
+    font-size: 0.55rem;
+}
+
+.meta-ruta {
+    border-top: 1px solid #d6c8b5;
+    padding-top: 0.7rem;
+    display: flex;
+    justify-content: space-between;
+    color: #76181d;
+    font-size: 0.75rem;
+}
+
+.detalle-ruta {
+    border-top: 1px solid #d6c8b5;
+    margin-top: 1rem;
+    padding-top: 1.2rem;
+}
+
+.detalle-ruta article {
+    display: grid;
+    grid-template-columns: 20px 1fr;
+    gap: 0.8rem;
+    margin-bottom: 1.2rem;
+}
+
+.detalle-ruta article > span {
+    width: 18px;
+    height: 18px;
+    background-color: #76181d;
+    border-radius: 50%;
+    display: block;
+    margin-top: 0.2rem;
+}
+
+.detalle-ruta article:last-child > span {
+    background-color: #d6a96f;
+}
+
+.detalle-ruta small {
+    color: #c49b5b;
+    font-size: 0.7rem;
+}
+
+.detalle-ruta h3 {
+    font-size: 0.95rem;
+    color: #2A211C;
+    margin-bottom: 0.2rem;
+}
+
+.detalle-ruta p {
+    font-size: 0.8rem;
+    line-height: 1.3;
+    color: #2A211C;
+}
+
+.boton-volver-contenedor {
+    margin-top: auto;
+    padding: 2rem 0 0;
+    background-color: transparent;
+}
+
+/* Responsive itinerarios */
+
+@media (max-width: 900px) {
+    .filtros-itinerarios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grilla-itinerarios {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .hero-itinerarios {
+        padding: 1rem;
+    }
+
+    .hero-itinerarios h1 {
+        font-size: 2rem;
+    }
+
+    .itinerarios-contenido {
+        padding: 1rem 1rem 1.5rem;
+    }
+
+    .filtros-itinerarios {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+    }
+
+    .card-ruta {
+        padding: 0.9rem;
+    }
+
+    .linea-ruta p {
+        font-size: 0.68rem;
+    }
+}
+/*PÁGINA SOBRE NOSOTROS*/
+
+.hero-nosotros {
+    background-color: #76181d;
+    color: #f6ead7;
+    padding: 2rem 2.2rem;
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.texto-hero-nosotros h1 {
+    font-family: "Tinos", serif;
+    font-style: italic;
+    font-size: 3rem;
+    font-weight: 400;
+    line-height: 1.1;
+    max-width: 720px;
+    margin-bottom: 1.5rem;
+}
+
+.frase-nosotros {
+    color: #d6a96f;
+    font-size: 1.25rem;
+    font-weight: 700;
+    max-width: 720px;
+    line-height: 1.3;
+}
+
+.hero-nosotros img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.proyecto-nosotros {
+    background-color: #E6DDD0;
+    padding: 2.5rem 2.2rem 4rem;
+}
+
+.subtitulo-nosotros {
+    color: #8a5d4d;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.proyecto-nosotros h2 {
+    font-family: "Tinos", serif;
+    font-style: italic;
+    font-size: 2.4rem;
+    font-weight: 400;
+    color: #2A211C;
+    margin-bottom: 1.2rem;
+}
+
+.proyecto-nosotros p {
+    max-width: 1000px;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+    color: #2A211C;
+}
+
+/* CONTACTO */
+
+.contacto-nosotros {
+    background-color: #f8f5ef;
+    text-align: center;
+    padding: 2rem 2.2rem 3rem;
+}
+
+.contacto-nosotros h2 {
+    color: #2A211C;
+    font-size: 1.2rem;
+    margin-bottom: 0.4rem;
+}
+
+.pregunta-contacto {
+    font-family: "Tinos", serif;
+    font-style: italic;
+    font-size: 2rem;
+    color: #2A211C;
+    margin-bottom: 0.8rem;
+}
+
+.contacto-nosotros > p {
+    max-width: 760px;
+    margin: 0 auto 1.5rem;
+    color: #5f5144;
+    line-height: 1.4;
+}
+
+/* BOTÓN DESPLEGABLE */
+
+.formulario-desplegable {
+    margin-top: 1.5rem;
+}
+
+.formulario-desplegable summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.formulario-desplegable summary::-webkit-details-marker {
+    display: none;
+}
+
+.boton-contacto {
+    display: inline-block;
+    background-color: #76181d;
+    color: #f6ead7;
+    text-decoration: none;
+    padding: 0.8rem 2rem;
+    border-radius: 12px;
+    font-family: "Tinos", serif;
+    font-size: 1.1rem;
+}
+
+.formulario-desplegable[open] .boton-contacto {
+    background-color: #e0cd9f;
+    color: #2A211C;
+}
+
+.formulario-desplegable[open] .boton-contacto::after {
+    content: " Cerrar";
+}
+
+/* FORMULARIO */
+
+.formulario-contacto {
+    background-color: transparent;
+    padding: 2rem 0 0;
+    text-align: left;
+}
+
+.formulario-contacto h2 {
+    font-family: "Tinos", serif;
+    font-style: italic;
+    font-size: 2rem;
+    font-weight: 400;
+    color: #76181d;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.formulario-contacto form {
+    background-color: #f8f5ef;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+    border: 1px solid #d6c8b5;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.fila-formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+}
+
+.formulario-contacto label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    color: #76181d;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04rem;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    background-color: #2A211C;
+    color: #f6ead7;
+    border: none;
+    border-radius: 8px;
+    padding: 0.9rem;
+    font-family: "Petrona", serif;
+    font-size: 1rem;
+}
+
+.formulario-contacto input::placeholder,
+.formulario-contacto textarea::placeholder {
+    color: #d6c8b5;
+}
+
+.formulario-contacto textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.acciones-formulario {
+    border-top: 1px solid #d6c8b5;
+    padding-top: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+}
+
+.acciones-formulario p {
+    color: #8a5d4d;
+    font-size: 0.85rem;
+    max-width: 500px;
+}
+
+.acciones-formulario button {
+    background-color: #76181d;
+    color: #f6ead7;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 12px;
+    font-family: "Tinos", serif;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* RESPONSIVE SOBRE NOSOTROS */
+
+@media (max-width: 900px) {
+    .hero-nosotros {
+        grid-template-columns: 1fr;
+    }
+
+    .fila-formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .acciones-formulario {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 560px) {
+    .hero-nosotros {
+        padding: 1rem;
+    }
+
+    .texto-hero-nosotros h1 {
+        font-size: 2.2rem;
+    }
+
+    .proyecto-nosotros,
+    .contacto-nosotros {
+        padding: 1.5rem 1rem;
+    }
+
+    .formulario-contacto form {
+        padding: 1.2rem;
+    }
+
+    .pregunta-contacto {
+        font-size: 1.6rem;
+    }
+}
